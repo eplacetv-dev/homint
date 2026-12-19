@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>הומינט · תדריך מודיעין לנכס לפני שקונים</title>
+<meta name="description" content="מקלידים כתובת, דירה וקומה — ומקבלים תדריך מ-17 מקורות ציבוריים: מחיר, תכנון ובנייה, מיגון, חינוך, סביבה ועלויות.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700;900&family=IBM+Plex+Sans+Hebrew:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --navy:#0a2540; --ink:#0b1f33; --soft:#3b4c60; --muted:#5d6d80; --accent:#0b7f78; --paper:#f4f7fb; --line:#d5dee8; --ease:cubic-bezier(0.23,1,0.32,1); }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"IBM Plex Sans Hebrew",Arial,sans-serif; color:var(--ink); background:var(--paper); line-height:1.6; }
+  a { color:var(--accent); }
+  .wrap { max-width:1120px; margin:0 auto; padding:0 24px; }
+  header.top { display:flex; justify-content:space-between; align-items:center; padding:22px 0; }
+  .logo { font-family:"Frank Ruhl Libre",serif; font-weight:900; font-size:26px; color:var(--navy); text-decoration:none; }
+  .logo small { font-family:"IBM Plex Sans Hebrew"; font-weight:500; font-size:13px; color:var(--muted); margin-inline-start:8px; }
+  .hero { display:grid; grid-template-columns:1fr 1.15fr; gap:48px; align-items:center; padding:40px 0 72px; }
+  h1 { font-family:"Frank Ruhl Libre",serif; font-weight:900; font-size:clamp(40px,5.4vw,66px); line-height:1.04; margin:0 0 20px; color:var(--navy); letter-spacing:-0.01em; }
+  .lede { font-size:19px; color:var(--soft); max-width:34em; margin:0 0 28px; }
+  .addr { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 28px; padding:0; list-style:none; }
+  .addr li { background:#fff; border:1px solid var(--line); border-radius:10px; padding:8px 12px; font-size:15px; }
+  .addr li b { display:block; font-size:11.5px; color:var(--muted); font-weight:500; }
+  .cta { display:flex; gap:12px; flex-wrap:wrap; }
+  .btn { display:inline-block; padding:13px 22px; border-radius:12px; font-weight:600; text-decoration:none; transition:transform 160ms var(--ease); }
+  .btn:active { transform:scale(0.97); }
+  .btn.primary { background:var(--navy); color:#fff; }
+  .btn.ghost { border:1.5px solid var(--navy); color:var(--navy); }
+  .shot { border-radius:14px; border:1px solid var(--line); box-shadow:0 24px 60px -30px rgba(10,37,64,.45); width:100%; height:auto; display:block; background:#fff; }
+  .hero .shot { transform:rotate(-1deg); }
+  section { padding:64px 0; border-top:1px solid var(--line); }
+  h2 { font-family:"Frank Ruhl Libre",serif; font-size:clamp(28px,3.4vw,40px); color:var(--navy); margin:0 0 10px; line-height:1.15; }
+  .sub { color:var(--soft); max-width:40em; margin:0 0 32px; font-size:17px; }
+  .sources { columns:3 220px; gap:32px; padding:0; margin:0; list-style:none; }
+  .sources li { break-inside:avoid; padding:10px 0; border-bottom:1px solid var(--line); font-size:15px; }
+  .sources li span { color:var(--muted); font-size:13px; display:block; }
+  .feat { display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:start; margin-bottom:64px; }
+  .feat:last-child { margin-bottom:0; }
+  .feat.flip > :first-child { order:2; }
+  .feat h3 { font-family:"Frank Ruhl Libre",serif; font-size:28px; margin:0 0 10px; color:var(--navy); }
+  .feat p { color:var(--soft); margin:0 0 12px; }
+  .feat ul { color:var(--soft); padding-inline-start:20px; margin:0; }
+  .honest { background:var(--navy); color:#e6eef7; border-radius:20px; padding:40px; display:grid; grid-template-columns:1fr 1fr; gap:40px; }
+  .honest h2 { color:#fff; }
+  .honest p, .honest li { color:#c3d1e0; }
+  .honest a { color:#5eead4; }
+  code { background:rgba(10,37,64,.07); padding:2px 6px; border-radius:6px; font-size:.92em; direction:ltr; unicode-bidi:embed; }
+  .honest code { background:rgba(255,255,255,.1); color:#fff; }
+  footer { padding:40px 0 60px; color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+  @media (max-width:860px) { .hero, .feat, .honest { grid-template-columns:1fr; } .feat.flip > :first-child { order:0; } .hero .shot { transform:none; } }
+  @media (prefers-reduced-motion:reduce) { .btn { transition:none; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="logo" href="./">הומינט<small>HOMINT</small></a>
+    <a class="repo-link" href="#" data-repo>הקוד ב-GitHub</a>
+  </header>
+
+  <div class="hero">
+    <div>
+      <h1>כל מה שאפשר לדעת על הדירה — לפני שחותמים.</h1>
+      <p class="lede">מקלידים עיר, רחוב, דירה וקומה. הומינט סורקת 17 מקורות ציבוריים ומחזירה תדריך: מה בונים סביב, איפה המקלט, כמה תעלה המשכנתא, ומה לבדוק בביקור.</p>
+      <ul class="addr" aria-label="דוגמה לחיפוש">
+        <li><b>עיר</b>פתח תקווה</li><li><b>רחוב</b>ז׳בוטינסקי 7</li><li><b>דירה</b>12</li><li><b>קומה</b>3</li>
+      </ul>
+      <div class="cta">
+        <a class="btn primary" href="#" data-repo-path="/blob/main/DEPLOY.md">הפעלה על שרת משלכם</a>
+        <a class="btn ghost" href="img/sample-report.pdf">דוח לדוגמה (PDF)</a>
+      </div>
+    </div>
+    <img class="shot" src="img/v7-cover.jpg" alt="שער התדריך: כתובת, ציון, ועובדות עיקריות על הנכס" width="1200" height="794">
+  </div>
+
+  <section>
+    <h2>17 מקורות, סריקה אחת</h2>
+    <p class="sub">כל נתון בתדריך מסומן במקור שלו ובסוג הראיה: רשמי, פתוח, מודל או הזנה שלכם. מה שלא נבדק — כתוב שלא נבדק.</p>
+    <ul class="sources">
+      <li>תוכניות בנייה<span>מנהל התכנון · מבא"ת</span></li>
+      <li>התרעות וזמן התגוננות<span>פיקוד העורף</span></li>
+      <li>מדד מחירי דירות<span>הלמ"ס</span></li>
+      <li>בתי ספר וגנים<span>משרד החינוך · data.gov.il</span></li>
+      <li>אנטנות סלולר<span>המשרד להגנת הסביבה</span></li>
+      <li>תחנות דלק וצנרת<span>data.gov.il</span></li>
+      <li>אתרי שימור<span>data.gov.il</span></li>
+      <li>אוויר וגובה<span>Open-Meteo</span></li>
+      <li>תחבורה, פארקים, מרפאות, מקלטים<span>OpenStreetMap</span></li>
+      <li>פשיעה ושימושי קרקע<span>מאגרים ממשלתיים פתוחים</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="feat">
+      <div>
+        <h3>מה בונים סביבכם, על תצלום אוויר</h3>
+        <p>כל תוכנית במרחק 500 מ' מסומנת לפי שלב — מאושרת, בהפקדה, בתכנון או תשתית לאומית — עם הסבר מה משתנה ומתי.</p>
+        <ul><li>רדיוס לבחירה: 100 מ' עד 1 ק"מ</li><li>רשימה טבלאית למי שלא רוצה מפה</li></ul>
+      </div>
+      <img class="shot" src="img/v7-planning.jpg" alt="מפת תוכניות בנייה סביב הנכס" loading="lazy" width="1200" height="1300">
+    </div>
+    <div class="feat flip">
+      <div>
+        <h3>התאמה למשפחה שלכם, לא לממוצע</h3>
+        <p>בוחרים פרופיל — משפחה עם ילדים, זוג, גיל שלישי, משקיע — מכוונים משקולות ומסמנים תנאי חובה. תנאי שנסתר הופך את התשובה ל"לא מתאים", גם אם הציון גבוה.</p>
+      </div>
+      <img class="shot" src="img/02-fit.jpg" alt="פאנל התאמה אישית עם תנאי חובה" loading="lazy" width="838" height="939">
+    </div>
+    <div class="feat">
+      <div>
+        <h3>עד חמישה נכסים, זה לצד זה</h3>
+        <p>מחיר, עלות חודשית, חינוך, תחבורה, מיגון ותכנון. "רק הבדלים" מסתיר את מה שזהה. ירוק מסמן מנצח רק כשההשוואה באמת תקפה — שטח לפי מודעה מול שטח לפי ארנונה לא מושווה.</p>
+      </div>
+      <img class="shot" src="img/10-compare.jpg" alt="טבלת השוואה בין שני נכסים" loading="lazy" width="1200" height="1150">
+    </div>
+    <div class="feat flip">
+      <div>
+        <h3>מה קורה אם הריבית עולה?</h3>
+        <p>מבחני רגישות למשכנתא, ומחשבון משקיעים עם תשואה, תזרים ו-IRR. ההנחות גלויות ואפשר לשנות כל אחת.</p>
+      </div>
+      <img class="shot" src="img/04-sensitivity.jpg" alt="טבלת מבחני רגישות למשכנתא" loading="lazy" width="838" height="544">
+    </div>
+  </section>
+
+  <section>
+    <div class="honest">
+      <div>
+        <h2>מה התדריך לא עושה</h2>
+        <ul>
+          <li>לא מחליף שמאי, עורך דין או מהנדס.</li>
+          <li>לא שולף עסקאות נדל"ן רשמיות — את אלה מדביקים מאתר רשות המסים.</li>
+          <li>לא קובע שיבוץ לבית ספר — זה נקבע באזורי הרישום של העירייה.</li>
+        </ul>
+      </div>
+      <div>
+        <h2>להריץ בעצמכם</h2>
+        <p>האפליקציה רצה על שרת Node עם Docker. על שרת עם דומיין:</p>
+        <p><code>docker compose up -d</code></p>
+        <p>ההוראות המלאות, כולל HTTPS אוטומטי, ב-<a href="#" data-repo-path="/blob/main/DEPLOY.md">DEPLOY.md</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>הומינט · מידע ציבורי בלבד. תצלומי אוויר © Esri, Maxar · מפות © OpenStreetMap.</footer>
+</div>
+<script>
+  // owner.github.io/repo → github.com/owner/repo
+  (function () {
+    var host = location.hostname, seg = location.pathname.split("/").filter(Boolean);
+    var base = /\.github\.io$/.test(host) ? "https://github.com/" + host.split(".")[0] + "/" + (seg[0] || host) : null;
+    document.querySelectorAll("[data-repo],[data-repo-path]").forEach(function (a) {
+      if (!base) { a.removeAttribute("href"); return; }
+      a.href = base + (a.getAttribute("data-repo-path") || "");
+    });
+  })();
+</script>
+</body>
+</html>
