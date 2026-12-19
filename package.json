@@ -1,0 +1,28 @@
+{
+  "name": "homint",
+  "version": "0.1.0",
+  "private": true,
+  "description": "HOMINT — דו\"ח מודיעין לנכס ממקורות גלויים",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@types/proj4": "^2.5.6",
+    "leaflet": "^1.9.4",
+    "next": "15.5.4",
+    "proj4": "^2.23.0",
+    "react": "19.1.1",
+    "react-dom": "19.1.1",
+    "zod": "3.25.76"
+  },
+  "devDependencies": {
+    "@types/leaflet": "^1.9.20",
+    "@types/node": "22.18.6",
+    "@types/react": "19.1.13",
+    "@types/react-dom": "19.1.9",
+    "typescript": "5.9.2"
+  }
+}

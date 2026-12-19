@@ -1,0 +1,32 @@
+# הפעלה: DOMAIN=example.co.il docker compose up -d --build
+# Caddy מנפיק תעודת HTTPS אוטומטית (Let's Encrypt) ברגע שהדומיין מצביע לשרת.
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    env_file: .env.production
+    volumes:
+      - homint-data:/app/.data
+    expose:
+      - "3000"
+
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    depends_on:
+      - app
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    environment:
+      DOMAIN: ${DOMAIN:?set DOMAIN in .env (e.g. DOMAIN=homint.co.il)}
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+
+volumes:
+  homint-data:
+  caddy-data:
+  caddy-config:
